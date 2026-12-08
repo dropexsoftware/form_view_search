@@ -1,0 +1,15 @@
+/* Form View Search - sticky search panel */
+
+/* Make the search panel sticky during scrolling */
+.o_form_view_search_panel.sticky-search {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    background: white !important;
+}
+
+/* Allow sticky positioning by preventing the list renderer from clipping overflow,
+   scoped only to lists that contain this module's search panel */
+.o_list_renderer:has(.o_form_view_search_panel.sticky-search) {
+    overflow: visible !important;
+}
