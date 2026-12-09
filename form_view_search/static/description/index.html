@@ -1,200 +1,124 @@
 <!--
-  Odoo 18 compatible module description.
-  Place this file at: <module>/static/description/index.html
-
-  Image paths below are relative to static/description/.
-  Keep all image assets inside that directory (or its subfolders).
-  Odoo 18 sanitizes this description: <style>, <script>, <link>, and
-  external CSS/JS are removed. Inline styles are retained.
+  Odoo 18 module description.
+  Save as: <module>/static/description/index.html
+  Keep all referenced images inside static/description/.
+  Uses conservative HTML, Bootstrap grid classes and inline styles only.
+  No JavaScript, external stylesheets, custom CSS, SVG, or CSS Grid.
 -->
-<div class="fvs-page"
-     style="box-sizing:border-box;width:100%;max-width:1120px;margin:0 auto;padding:0;color:#242424;background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-wrap:anywhere;">
+<div class="container-fluid" style="max-width:1120px;margin:0 auto;padding:0;color:#292929;background:#ffffff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">
 
-    <!-- Header -->
-    <div class="fvs-header"
-         style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:20px 4%;border-bottom:1px solid #e8e8e8;">
-        <div class="fvs-company" style="box-sizing:border-box;display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;font-weight:700;font-size:20px;flex-wrap:wrap;">
-            <img src="./assets/icons/dropex_logo.png" alt="Dropex Software logo"
-                 style="display:block;max-width:min(150px,100%);max-height:48px;width:auto;height:auto;object-fit:contain;"/>
-            <span>DROPEX SOFTWARE</span>
+    <!-- Brand header -->
+    <div class="row align-items-center" style="margin:0;padding:18px 12px;border-bottom:1px solid #e8e8e8;">
+        <div class="col-12 col-md-6 text-center text-md-left" style="padding:8px 10px;">
+            <img src="./assets/icons/dropex_logo.png" alt="Dropex Software" style="display:inline-block;width:auto;max-width:150px;max-height:46px;vertical-align:middle;"/>
+            <span style="display:inline-block;margin-left:8px;color:#292929;font-size:18px;font-weight:bold;vertical-align:middle;">DROPEX SOFTWARE</span>
         </div>
-<div style="box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:100%;font-size:13px;">
-
-    <span style="padding:6px 14px; border-radius:50px; background:#E8F0FE; color:#444444; font-weight:600;">
-        Community
-    </span>
-
-    <span style="padding:6px 14px; border-radius:50px; background:#F0EAF6; color:#444444; font-weight:600;">
-        Enterprise
-    </span>
-
-    <span style="padding:6px 14px; border-radius:50px; background:#E9ECEF; color:#444444; font-weight:600;">
-        Odoo Apps
-    </span>
-
-    <a href="mailto:dropex.software@gmail.com"
-       style="padding:6px 10px; color:#222222; text-decoration:none; font-weight:600;">
-        &#9993; Email Us
-    </a>
-
-</div>
+        <div class="col-12 col-md-6 text-center text-md-right" style="padding:8px 10px;font-size:13px;">
+            <span style="display:inline-block;margin:3px;padding:5px 11px;border-radius:18px;background:#f0eaf6;color:#5b2c83;font-weight:bold;">Community</span>
+            <span style="display:inline-block;margin:3px;padding:5px 11px;border-radius:18px;background:#f0eaf6;color:#5b2c83;font-weight:bold;">Enterprise</span>
+            <span style="display:inline-block;margin:3px;padding:5px 11px;border-radius:18px;background:#f0eaf6;color:#5b2c83;font-weight:bold;">Odoo Apps</span>
+            <a href="mailto:dropex.software@gmail.com" style="display:inline-block;margin:3px;padding:5px 8px;color:#5b2c83;font-weight:bold;text-decoration:none;">&#9993; Email Us</a>
+        </div>
     </div>
 
-    <!-- Hero -->
-    <div class="fvs-hero" style="display:flex;flex-wrap:wrap;gap:30px;align-items:center;padding:48px 4% 34px;">
-        <div class="fvs-hero-copy" style="box-sizing:border-box;display:flex;flex:1 1 360px;min-width:0;max-width:100%;align-items:flex-start;gap:22px;flex-wrap:wrap;">
-            <img class="fvs-icon" src="./icon.png" alt="Form View Search module icon"
-                 style="display:block;width:clamp(76px,12vw,112px);height:auto;max-width:100%;object-fit:contain;border-radius:20px;flex:0 0 auto;"/>
-            <div style="min-width:0;">
-                <h1 style="font-size:34px;line-height:1.2;margin:0 0 12px;color:#191919;">Form View Search</h1>
-                <p style="font-size:17px;color:#555;margin:0;">Search and find list items directly inside configured
-                    Odoo form views.</p>
-                <p style="margin:16px 0 0;"><a href="mailto:dropex.software@gmail.com"
-                                               style="color:#5b2c83;text-decoration:none;">Contact us about this module
-                    &#8594;</a></p>
-            </div>
+    <!-- Product introduction -->
+    <div class="row align-items-center" style="margin:0;padding:30px 12px 24px;">
+        <div class="col-12 col-md-5 text-center text-md-left" style="padding:12px;">
+            <img src="./icon.png" alt="Form View Search module icon" style="display:block;width:96px;height:96px;max-width:100%;object-fit:contain;margin:0 auto 16px;"/>
+            <h1 style="margin:0 0 12px;color:#202020;font-size:30px;line-height:1.2;font-weight:700;">Form View Search</h1>
+            <p style="margin:0;color:#606060;font-size:16px;line-height:1.6;">Search and find list items directly inside configured Odoo form views.</p>
+            <p style="margin:16px 0 0;"><a href="mailto:dropex.software@gmail.com" style="color:#6f3695;font-weight:bold;text-decoration:none;">Contact us about this module &#8594;</a></p>
         </div>
-        <div class="fvs-hero-shot"
-             style="box-sizing:border-box;flex:1 1 420px;min-width:0;max-width:100%;border:1px solid #ededed;border-radius:12px;overflow:hidden;">
-            <img src="./banner.png" alt="Form View Search module banner"
-                 style="display:block;width:100%;max-width:100%;height:auto;"/>
+        <div class="col-12 col-md-7" style="padding:12px;">
+            <img src="./banner.png" alt="Form View Search module banner" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #eeeeee;border-radius:8px;"/>
         </div>
     </div>
 
     <!-- Key highlights -->
-
-<div class="fvs-section" style="padding:30px 4%;">
-    <h2 style="font-size:26px;margin:0 0 22px;color:#191919;">
-        Key Highlights
-    </h2>
-
-    <div style="height:3px;width:44px;background:#6f3695;margin:-14px 0 24px;border-radius:3px;"></div>
-
-    <div class="fvs-highlights"
-         style="box-sizing:border-box;display:flex;flex-flow:row wrap;align-items:stretch;gap:14px;width:100%;max-width:100%;">
-
-        <div class="fvs-highlight" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;text-align:center;padding:22px 18px;border:1px solid #e8e8e8;border-radius:10px;background:#fff;">
-            <div style="display:flex;align-items:center;justify-content:center;margin:0 auto 12px;width:54px;height:54px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;">
-                &#8981;
+    <div style="padding:26px 12px;">
+        <h2 style="margin:0 0 8px;color:#202020;font-size:25px;line-height:1.25;">Key Highlights</h2>
+        <div style="width:42px;height:3px;margin:0 0 20px;background:#6f3695;"></div>
+        <div class="row" style="margin:0 -7px;">
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 16px;border:1px solid #e8e8e8;border-radius:8px;text-align:center;background:#ffffff;">
+                    <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;line-height:48px;">&#8981;</div>
+                    <h3 style="margin:0 0 7px;font-size:17px;color:#292929;">Instant Search</h3>
+                    <p style="margin:0;color:#666666;font-size:14px;">Find list items quickly inside a form view.</p>
+                </div>
             </div>
-            <h3 style="font-size:17px;margin:0 0 8px;">Instant Search</h3>
-            <p style="font-size:14px;line-height:1.6;color:#606060;margin:0;">
-                Find list items quickly inside a form view.
-            </p>
-        </div>
-
-        <div class="fvs-highlight" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;text-align:center;padding:22px 18px;border:1px solid #e8e8e8;border-radius:10px;background:#fff;">
-            <div style="display:flex;align-items:center;justify-content:center;margin:0 auto 12px;width:54px;height:54px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;">
-                &#8599;
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 16px;border:1px solid #e8e8e8;border-radius:8px;text-align:center;background:#ffffff;">
+                    <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;line-height:48px;">&#8599;</div>
+                    <h3 style="margin:0 0 7px;font-size:17px;color:#292929;">Improved Productivity</h3>
+                    <p style="margin:0;color:#666666;font-size:14px;">Access related records without leaving the form.</p>
+                </div>
             </div>
-            <h3 style="font-size:17px;margin:0 0 8px;">Improved Productivity</h3>
-            <p style="font-size:14px;line-height:1.6;color:#606060;margin:0;">
-                Access related records without leaving the form.
-            </p>
-        </div>
-
-        <div class="fvs-highlight" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;text-align:center;padding:22px 18px;border:1px solid #e8e8e8;border-radius:10px;background:#fff;">
-            <div style="display:flex;align-items:center;justify-content:center;margin:0 auto 12px;width:54px;height:54px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;">
-                &#10003;
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 16px;border:1px solid #e8e8e8;border-radius:8px;text-align:center;background:#ffffff;">
+                    <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;line-height:48px;">&#10003;</div>
+                    <h3 style="margin:0 0 7px;font-size:17px;color:#292929;">Sticky Search Bar</h3>
+                    <p style="margin:0;color:#666666;font-size:14px;">Keep search easily accessible while scrolling through records.</p>
+                </div>
             </div>
-            <h3 style="font-size:17px;margin:0 0 8px;">Sticky Search Bar</h3>
-            <p style="font-size:14px;line-height:1.6;color:#606060;margin:0;">
-                Keep search easily accessible while scrolling through records.
-            </p>
-        </div>
-
-        <div class="fvs-highlight" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;text-align:center;padding:22px 18px;border:1px solid #e8e8e8;border-radius:10px;background:#fff;">
-            <div style="display:flex;align-items:center;justify-content:center;margin:0 auto 12px;width:54px;height:54px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;">
-                &#9881;
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 16px;border:1px solid #e8e8e8;border-radius:8px;text-align:center;background:#ffffff;">
+                    <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;line-height:48px;">&#9881;</div>
+                    <h3 style="margin:0 0 7px;font-size:17px;color:#292929;">Easy Configuration</h3>
+                    <p style="margin:0;color:#666666;font-size:14px;">Customize search behaviour to suit your workflow.</p>
+                </div>
             </div>
-            <h3 style="font-size:17px;margin:0 0 8px;">Easy Configuration</h3>
-            <p style="font-size:14px;line-height:1.6;color:#606060;margin:0;">
-                Customize search behaviour to suit your workflow.
-            </p>
-        </div>
-
-        <div class="fvs-highlight" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;text-align:center;padding:22px 18px;border:1px solid #e8e8e8;border-radius:10px;background:#fff;">
-            <div style="display:flex;align-items:center;justify-content:center;margin:0 auto 12px;width:54px;height:54px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;">
-                &#10003;
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 16px;border:1px solid #e8e8e8;border-radius:8px;text-align:center;background:#ffffff;">
+                    <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#f1ebf5;color:#6f3695;font-size:25px;font-weight:bold;line-height:48px;">&#10003;</div>
+                    <h3 style="margin:0 0 7px;font-size:17px;color:#292929;">Native Experience</h3>
+                    <p style="margin:0;color:#666666;font-size:14px;">Enjoy a clean and intuitive Odoo-style interface.</p>
+                </div>
             </div>
-            <h3 style="font-size:17px;margin:0 0 8px;">Native Experience</h3>
-            <p style="font-size:14px;line-height:1.6;color:#606060;margin:0;">
-                Enjoy a clean and intuitive Odoo-style interface.
-            </p>
         </div>
-
     </div>
-</div>
 
-
-    <!-- Screenshot sections. Native disclosure controls work without JavaScript. -->
-    <div class="fvs-section" style="padding:30px 4%;">
-
-        <details open="open"
-                 style="border:1px solid #e5e5e5;border-radius:8px;margin-bottom:14px;padding:0 18px 18px;background:#fff;">
-            <summary
-                    style="cursor:pointer;list-style-position:inside;padding:16px 4px;font-size:20px;font-weight:700;color:#5b2c83;">
+    <!-- Screenshots: expandable section retained from the previous design -->
+    <div style="padding:26px 12px;">
+        <details open="open" style="border:1px solid #e5e5e5;border-radius:8px;margin-bottom:14px;padding:0 18px 18px;background:#ffffff;">
+            <summary style="cursor:pointer;list-style-position:inside;padding:16px 4px;font-size:20px;font-weight:700;color:#5b2c83;">
                 &#9635; Screenshots
             </summary>
-            <p style="font-size:14px;line-height:1.5;color:#666;margin:0 4px 14px;">Explore how the module works in your Odoo database.</p>
-
+            <p style="margin:0 4px 14px;color:#666666;font-size:14px;line-height:1.5;">Explore how the module works in your Odoo database.</p>
             <div style="padding:8px 0 0;">
-
-                <div style="text-align:left;margin-top:5px;">
-
-                    <div style="margin-bottom:20px;">
-                        <h6 align="center">Configure Models in Settings to Enable Form View Search</h6><br/>
-                        <img src="assets/screenshots/Screenshot1.png"
-                             alt="Dropex Module Screenshot 1"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-
-                    <div style="margin-bottom:20px;">
-                        <img src="assets/screenshots/Screenshot2.png"
-                             alt="Dropex Module Screenshot 2"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-
-                    <div style="margin-bottom:20px;">
-                        <h6 align="center">Sale Order Search</h6><br/>
-                        <img src="assets/screenshots/Screenshot3.png"
-                             alt="Dropex Module Screenshot 3"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-
-                  <div style="margin-bottom:20px;">
-                        <img src="assets/screenshots/Screenshot4.png"
-                             alt="Dropex Module Screenshot 4"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-                  <div style="margin-bottom:20px;">
-                      <h6 align="center">Purchase Order Search</h6><br/>
-                        <img src="assets/screenshots/Screenshot5.png"
-                             alt="Dropex Module Screenshot 5"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-                  <div style="margin-bottom:20px;">
-                        <img src="assets/screenshots/Screenshot6.png"
-                             alt="Dropex Module Screenshot 6"
-                             style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px;"/>
-                    </div>
-
+                <div style="margin:0 0 20px;">
+                    <h3 style="margin:0 0 10px;text-align:center;color:#333333;font-size:16px;">Configure Models in Settings to Enable Form View Search</h3>
+                    <img src="./assets/screenshots/Screenshot1.png" alt="Configure models in settings" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
+                </div>
+                <div style="margin:0 0 20px;">
+                    <img src="./assets/screenshots/Screenshot2.png" alt="Form View Search settings screenshot" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
+                </div>
+                <div style="margin:0 0 20px;">
+                    <h3 style="margin:0 0 10px;text-align:center;color:#333333;font-size:16px;">Sale Order Search</h3>
+                    <img src="./assets/screenshots/Screenshot3.png" alt="Sale Order Search screenshot" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
+                </div>
+                <div style="margin:0 0 20px;">
+                    <img src="./assets/screenshots/Screenshot4.png" alt="Sale Order Search interface screenshot" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
+                </div>
+                <div style="margin:0 0 20px;">
+                    <h3 style="margin:0 0 10px;text-align:center;color:#333333;font-size:16px;">Purchase Order Search</h3>
+                    <img src="./assets/screenshots/Screenshot5.png" alt="Purchase Order Search screenshot" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
+                </div>
+                <div style="margin:0;">
+                    <img src="./assets/screenshots/Screenshot6.png" alt="Purchase Order Search interface screenshot" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #dddddd;border-radius:8px;"/>
                 </div>
             </div>
         </details>
-<!-- release note section -->
-        <details
-                style="border:1px solid #e5e5e5;border-radius:8px;margin-bottom:14px;padding:0 18px 18px;background:#fff;">
-            <summary
-                    style="cursor:pointer;list-style-position:inside;padding:16px 4px;font-size:20px;font-weight:700;color:#5b2c83;">
+
+        <!-- Release notes: expandable section retained from the previous design -->
+        <details style="border:1px solid #e5e5e5;border-radius:8px;margin-bottom:14px;padding:0 18px 18px;background:#ffffff;">
+            <summary style="cursor:pointer;list-style-position:inside;padding:16px 4px;font-size:20px;font-weight:700;color:#5b2c83;">
                 &#9634; Release Notes
             </summary>
             <div style="padding:8px 0 0;">
-                <div class="fvs-release"
-                     style="border:1px solid #e8e8e8;border-radius:10px;padding:22px;margin-bottom:14px;">
-                    <h3 style="font-size:18px;margin:0 0 8px;">Version 18.0.1.0.0</h3>
-                    <p style="font-size:18px;margin:0 0 8px;">6 December 2026</p>
-                    <ul style="margin:0;padding-left:22px;">
+                <div style="border:1px solid #e8e8e8;border-radius:10px;padding:20px;margin-bottom:8px;background:#ffffff;">
+                    <h3 style="margin:0 0 8px;color:#292929;font-size:18px;">Version 18.0.1.0.0</h3>
+                    <p style="margin:0 0 8px;color:#777777;font-size:14px;">6 December 2026</p>
+                    <ul style="margin:0;padding-left:22px;color:#555555;font-size:14px;">
                         <li>Initial release.</li>
                         <li>Search list items from configured form views.</li>
                     </ul>
@@ -203,100 +127,73 @@
         </details>
     </div>
 
-    <!--  &lt;!&ndash; Related products &ndash;&gt;-->
-    <!--  <div class="fvs-section" style="padding:30px 4%;">-->
-    <!--    <h2 style="font-size:26px;margin:0 0 22px;color:#191919;">Related Products</h2>-->
-    <!--    <div style="height:3px;width:44px;background:#6f3695;margin:-14px 0 24px;border-radius:3px;"></div>-->
-    <!--    &lt;!&ndash; Duplicate a product card for each related module. Replace image, link, title and text. &ndash;&gt;-->
-    <!--    <div class="fvs-carousel" style="display:flex;flex-wrap:wrap;gap:14px;padding:4px 2px 14px;">-->
-    <!--      <div class="fvs-product" style="box-sizing:border-box;flex:1 1 200px;max-width:260px;border:1px solid #e5e5e5;border-radius:10px;padding:18px;background:#fff;">-->
-    <!--        <h3 style="font-size:17px;margin:0 0 8px;"><span style="color:#5b2c83;">Related Module One</span></h3>-->
-    <!--        <p style="font-size:14px;color:#666;margin:0;">Short description of the related module.</p>-->
-    <!--      </div>-->
-    <!--      <div class="fvs-product" style="box-sizing:border-box;flex:1 1 200px;max-width:260px;border:1px solid #e5e5e5;border-radius:10px;padding:18px;background:#fff;">-->
-    <!--        <h3 style="font-size:17px;margin:0 0 8px;"><span style="color:#5b2c83;">Related Module Two</span></h3>-->
-    <!--        <p style="font-size:14px;color:#666;margin:0;">Short description of the related module.</p>-->
-    <!--      </div>-->
-    <!--      <div class="fvs-product" style="box-sizing:border-box;flex:1 1 200px;max-width:260px;border:1px solid #e5e5e5;border-radius:10px;padding:18px;background:#fff;">-->
-    <!--        <h3 style="font-size:17px;margin:0 0 8px;"><span style="color:#5b2c83;">Related Module Three</span></h3>-->
-    <!--        <p style="font-size:14px;color:#666;margin:0;">Short description of the related module.</p>-->
-    <!--      </div>-->
-    <!--      <div class="fvs-product" style="box-sizing:border-box;flex:1 1 200px;max-width:260px;border:1px solid #e5e5e5;border-radius:10px;padding:18px;background:#fff;">-->
-    <!--        <h3 style="font-size:17px;margin:0 0 8px;"><span style="color:#5b2c83;">Related Module Four</span></h3>-->
-    <!--        <p style="font-size:14px;color:#666;margin:0;">Short description of the related module.</p>-->
-    <!--      </div>-->
-    <!--    </div>-->
-    <!--  </div>-->
-
-<!-- Service Section -->
-<div class="fvs-services" style="box-sizing:border-box;width:100%;max-width:100%;padding:30px 4%;background:#f7f8fc;text-align:center;overflow:hidden;">
-    <h2 style="font-size:28px;line-height:1.25;color:#263248;margin:0 0 10px;">Our Odoo Services</h2>
-    <p style="color:#687386;font-size:15px;line-height:1.6;margin:0 0 22px;">Complete Odoo solutions to help your business grow.</p>
-
-    <div class="fvs-service-grid" style="box-sizing:border-box;display:flex;flex-flow:row wrap;align-items:stretch;gap:14px;width:100%;max-width:100%;text-align:center;">
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Launch / implementation" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#8599;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Odoo Implementation</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Seamless Odoo deployment for your business.</p>
-        </div>
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Customization" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#9881;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Odoo Customization</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Custom features and workflows.</p>
-        </div>
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Support" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#9742;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Odoo Support</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Technical assistance and maintenance.</p>
-        </div>
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Migration" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#8635;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Odoo Migration</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Smooth version and data migration.</p>
-        </div>
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Integration" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#8644;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Odoo Integration</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Connect Odoo with external applications.</p>
-        </div>
-        <div class="fvs-service-card" style="box-sizing:border-box;flex:1 1 280px;min-width:0;max-width:100%;padding:24px 18px;background:#fff;border:1px solid #eee;border-radius:12px;">
-            <div role="img" aria-label="Developer" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:#f1ebf5;color:#6f3695;font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:600;line-height:1;">&#60;/&#62;</div>
-            <h3 style="font-size:18px;line-height:1.3;color:#263248;margin:10px 0 8px;">Hire Odoo Developer</h3>
-            <p style="font-size:14px;line-height:1.6;color:#687386;margin:0;">Experienced developers for your projects.</p>
-        </div>
-    </div>
-</div>
-
-
-<!-- Company footer -->
-    <div class="fvs-footer" style="background:#f7f7f8;border-top:1px solid #e5e5e5;padding:28px 4%;margin-top:32px;">
-        <div class="fvs-footer-grid" style="box-sizing:border-box;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;width:100%;min-width:0;">
-            <div style="box-sizing:border-box;flex:1 1 220px;min-width:0;max-width:100%;">
-                <h3 style="margin:0 0 8px;font-size:18px;">DROPEX SOFTWARE</h3>
-                <p style="margin:4px 0;color:#555;font-size:14px;">Building useful business solutions for Odoo.</p>
+    <!-- Services -->
+    <div style="margin-top:12px;padding:28px 12px;background:#f7f6fa;text-align:center;">
+        <h2 style="margin:0 0 8px;color:#29243a;font-size:25px;line-height:1.25;">Our Odoo Services</h2>
+        <p style="margin:0 0 20px;color:#687386;font-size:14px;">Complete Odoo solutions to help your business grow.</p>
+        <div class="row" style="margin:0 -7px;">
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:27px;font-weight:bold;line-height:52px;">&#8599;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Odoo Implementation</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Seamless Odoo deployment for your business.</p>
+                </div>
             </div>
-            <div style="box-sizing:border-box;flex:1 1 220px;min-width:0;max-width:100%;">
-                <p style="margin:4px 0;color:#555;font-size:14px;">&#9993; <a href="mailto:dropex.software@gmail.com"
-                                                                              style="color:#5b2c83;text-decoration:none;">dropex.software@gmail.com</a>
-                </p>
-                <p style="margin:4px 0;color:#555;font-size:14px;">&#8962; <a href=""
-                                                                              style="color:#5b2c83;text-decoration:none;">dropexsoftwares</a>
-                </p>
-                <p style="margin:4px 0;color:#555;font-size:14px;">&#9742; +971 524166788</p>
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:27px;font-weight:bold;line-height:52px;">&#9881;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Odoo Customization</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Custom features and workflows.</p>
+                </div>
             </div>
-            <div style="box-sizing:border-box;flex:1 1 180px;min-width:0;max-width:100%;">
-                <p style="margin:4px 0;color:#555;font-size:14px;"><strong>Follow us</strong></p>
-                <p style="margin:4px 0;color:#555;font-size:14px;"><a href="#"
-                                                                      style="color:#5b2c83;text-decoration:none;">LinkedIn</a>
-                    &#183; <a href="https://www.youtube.com/@Dropex-Software"
-                              style="color:#5b2c83;text-decoration:none;">YouTube</a> &#183; <a
-                            href="https://github.com/dropexsoftware/dropex-erp.git"
-                            style="color:#5b2c83;text-decoration:none;">GitHub</a></p>
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:27px;font-weight:bold;line-height:52px;">&#9742;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Odoo Support</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Technical assistance and maintenance.</p>
+                </div>
             </div>
-        </div>
-        <div style="text-align:center;border-top:1px solid #ddd;padding-top:16px;margin-top:22px;color:#777;font-size:13px;">
-            &#169; 2026 DROPEX SOFTWARE. All rights reserved.
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:27px;font-weight:bold;line-height:52px;">&#8635;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Odoo Migration</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Smooth version and data migration.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:27px;font-weight:bold;line-height:52px;">&#8644;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Odoo Integration</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Connect Odoo with external applications.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4" style="padding:7px;">
+                <div style="height:100%;padding:20px 14px;border:1px solid #ece8f0;border-radius:8px;background:#ffffff;">
+                    <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:12px;background:#f1ebf5;color:#6f3695;font-size:23px;font-weight:bold;line-height:52px;">&lt;/&gt;</div>
+                    <h3 style="margin:0 0 7px;color:#29243a;font-size:17px;">Hire Odoo Developer</h3>
+                    <p style="margin:0;color:#687386;font-size:13px;">Experienced developers for your projects.</p>
+                </div>
+            </div>
         </div>
     </div>
 
+    <!-- Footer -->
+    <div style="margin-top:24px;padding:24px 12px;background:#f7f7f8;border-top:1px solid #e5e5e5;">
+        <div class="row" style="margin:0;">
+            <div class="col-12 col-md-5" style="padding:8px 10px;">
+                <h3 style="margin:0 0 7px;color:#292929;font-size:17px;">DROPEX SOFTWARE</h3>
+                <p style="margin:0;color:#555555;font-size:13px;">Building useful business solutions for Odoo.</p>
+            </div>
+            <div class="col-12 col-md-4" style="padding:8px 10px;">
+                <p style="margin:3px 0;color:#555555;font-size:13px;">&#9993; <a href="mailto:dropex.software@gmail.com" style="color:#5b2c83;text-decoration:none;">dropex.software@gmail.com</a></p>
+                <p style="margin:3px 0;color:#555555;font-size:13px;">&#9742; +971 52 416 6788</p>
+                <p style="margin:3px 0;color:#555555;font-size:13px;">&#8962; dropexsoftwares</p>
+            </div>
+            <div class="col-12 col-md-3" style="padding:8px 10px;">
+                <p style="margin:3px 0;color:#555555;font-size:13px;font-weight:bold;">Follow us</p>
+                <p style="margin:3px 0;font-size:13px;"><a href="https://www.youtube.com/@Dropex-Software" style="color:#5b2c83;text-decoration:none;">YouTube</a> &nbsp;|&nbsp; <a href="https://github.com/dropexsoftware/dropex-erp" style="color:#5b2c83;text-decoration:none;">GitHub</a></p>
+            </div>
+        </div>
+        <div style="margin-top:14px;padding-top:12px;border-top:1px solid #dddddd;text-align:center;color:#777777;font-size:12px;">&#169; 2026 DROPEX SOFTWARE. All rights reserved.</div>
+    </div>
 </div>
